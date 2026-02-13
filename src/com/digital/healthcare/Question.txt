@@ -1,0 +1,26 @@
+ASSESSMENT 1: Digital Healthcare Platform
+
+You are required to develop a console-based Digital Healthcare Platform that manages:
+•	Patient Registration
+•	Doctor Management
+•	Appointment Scheduling
+•	Medical Records Management
+•	Prescription Handling
+
+The system must be developed using:
+•	 OOP concepts (Abstraction, Encapsulation, Inheritance, Polymorphism)
+•	Exception Handling (Custom & Inbuilt)
+•	Collection Framework (List, Map, Set)
+•	Java 8 Features (Lambda, Streams, Functional Interfaces)
+
+Business Rules
+1.	A doctor cannot have two appointments at the same date & time.
+2.	Appointment must exist before adding prescription.
+3.	A patient cannot cancel someone else’s appointment.
+4.	Specialization must be unique (use Set).
+5.	Appointment date cannot be in the past.
+
+Deliverables:
+1.	Source code should be pushed to github in a separate repository
+2.	Build should be created and tested using ANT build
+
